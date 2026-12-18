@@ -1,0 +1,9 @@
+source_dataset,images,unique_patient_groups,normal,covid19,other_pneumonia,primary_license,splits
+actualmed,58,51,0,58,0,Actualmed Research Open Repository,"internal_test,train,validation"
+cohen_ieee8023,465,295,0,278,187,CC BY-NC-SA,"internal_test,train,validation"
+covidgr_1_0,852,852,426,426,0,DaSCI / Univ. of Granada Academic Research Open Data,external_test
+figure1,35,35,0,33,2,Figure1 Research Open Repository,"internal_test,train,validation"
+midrc_ricord_1c,254,250,0,254,0,CC BY-NC 4.0 (TCIA),"internal_test,train,validation"
+nih_cxr14,1554,1005,1000,0,554,CC0 / Public Domain (NIH Clinical Center),"internal_test,train,validation"
+nlm_montgomery,80,80,80,0,0,NLM/NIH Public Domain,"internal_test,train,validation"
+nlm_shenzhen,150,150,150,0,0,NLM/NIH Public Domain,"internal_test,train,validation"

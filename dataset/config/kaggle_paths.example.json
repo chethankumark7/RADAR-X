@@ -1,0 +1,12 @@
+{
+  "dataset_root": "/kaggle/input/radar-x-dataset",
+  "manifest_csv": "/kaggle/input/radar-x-dataset/manifests/dataset_manifest.csv",
+  "splits_dir": "/kaggle/input/radar-x-dataset/manifests/splits",
+  "train_csv": "/kaggle/input/radar-x-dataset/manifests/splits/train.csv",
+  "validation_csv": "/kaggle/input/radar-x-dataset/manifests/splits/validation.csv",
+  "internal_test_csv": "/kaggle/input/radar-x-dataset/manifests/splits/internal_test.csv",
+  "external_test_csv": "/kaggle/input/radar-x-dataset/manifests/splits/external_test.csv",
+  "processed_images_dir": "/kaggle/input/radar-x-dataset/processed",
+  "class_mapping_json": "/kaggle/input/radar-x-dataset/config/class_mapping.json",
+  "working_output_dir": "/kaggle/working/radar_x_outputs"
+}

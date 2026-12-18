@@ -1,0 +1,39 @@
+{
+  "dataset_name": "RADAR-X Curated Multi-Source CXR Dataset",
+  "directive": "RX-DATA-002",
+  "total_images": 3448,
+  "total_patient_groups": 2718,
+  "preprocessing": {
+    "target_size": [
+      224,
+      224
+    ],
+    "strategy": "aspect_preserving_letterbox_pad_bilinear",
+    "channels": 3,
+    "color_mode": "RGB",
+    "dicom_handling": "RescaleSlope/Intercept + MONOCHROME1 inversion + 0.5-99.5 percentile windowing",
+    "normalization_for_training": {
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    }
+  },
+  "class_mapping": {
+    "0": "Normal",
+    "1": "COVID-19",
+    "2": "Other Pneumonia"
+  },
+  "splits": {
+    "train": 1854,
+    "validation": 371,
+    "internal_test": 371,
+    "external_test": 852
+  }
+}

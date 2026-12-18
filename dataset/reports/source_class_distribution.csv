@@ -1,0 +1,10 @@
+source_dataset,COVID-19,Normal,Other Pneumonia,All
+actualmed,58,0,0,58
+cohen_ieee8023,278,0,187,465
+covidgr_1_0,426,426,0,852
+figure1,33,0,2,35
+midrc_ricord_1c,254,0,0,254
+nih_cxr14,0,1000,554,1554
+nlm_montgomery,0,80,0,80
+nlm_shenzhen,0,150,0,150
+All,1049,1656,743,3448

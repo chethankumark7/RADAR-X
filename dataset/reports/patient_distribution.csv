@@ -1,0 +1,32 @@
+source_dataset,split,harmonized_label,images,unique_patient_groups
+actualmed,internal_test,COVID-19,8,7
+actualmed,train,COVID-19,42,36
+actualmed,validation,COVID-19,8,8
+cohen_ieee8023,internal_test,COVID-19,40,26
+cohen_ieee8023,internal_test,Other Pneumonia,26,16
+cohen_ieee8023,train,COVID-19,198,129
+cohen_ieee8023,train,Other Pneumonia,134,80
+cohen_ieee8023,validation,COVID-19,40,27
+cohen_ieee8023,validation,Other Pneumonia,27,17
+covidgr_1_0,external_test,COVID-19,426,426
+covidgr_1_0,external_test,Normal,426,426
+figure1,internal_test,COVID-19,5,5
+figure1,train,COVID-19,23,23
+figure1,train,Other Pneumonia,1,1
+figure1,validation,COVID-19,5,5
+figure1,validation,Other Pneumonia,1,1
+midrc_ricord_1c,internal_test,COVID-19,36,36
+midrc_ricord_1c,train,COVID-19,182,181
+midrc_ricord_1c,validation,COVID-19,36,33
+nih_cxr14,internal_test,Normal,143,102
+nih_cxr14,internal_test,Other Pneumonia,79,51
+nih_cxr14,train,Normal,714,510
+nih_cxr14,train,Other Pneumonia,396,258
+nih_cxr14,validation,Normal,143,103
+nih_cxr14,validation,Other Pneumonia,79,50
+nlm_montgomery,internal_test,Normal,12,12
+nlm_montgomery,train,Normal,57,57
+nlm_montgomery,validation,Normal,11,11
+nlm_shenzhen,internal_test,Normal,22,22
+nlm_shenzhen,train,Normal,107,107
+nlm_shenzhen,validation,Normal,21,21

@@ -1,0 +1,125 @@
+source_dataset,original_label,harmonized_label,class_index,rationale
+cohen_ieee8023,Pneumonia/Viral/COVID-19,COVID-19,1,COVID-19 finding with RT_PCR_positive=Y
+cohen_ieee8023,Pneumonia,Other Pneumonia,2,Non-COVID viral/bacterial/fungal pneumonia
+cohen_ieee8023,Pneumonia/Viral/SARS,Other Pneumonia,2,Non-COVID viral/bacterial/fungal pneumonia
+cohen_ieee8023,Pneumonia/Fungal/Pneumocystis,Other Pneumonia,2,Non-COVID viral/bacterial/fungal pneumonia
+cohen_ieee8023,Pneumonia/Bacterial/Streptococcus,Other Pneumonia,2,Non-COVID viral/bacterial/fungal pneumonia
+cohen_ieee8023,Pneumonia/Bacterial/Chlamydophila,Other Pneumonia,2,Non-COVID viral/bacterial/fungal pneumonia
+cohen_ieee8023,Pneumonia/Bacterial/E.Coli,Other Pneumonia,2,Non-COVID viral/bacterial/fungal pneumonia
+cohen_ieee8023,Pneumonia/Bacterial/Klebsiella,Other Pneumonia,2,Non-COVID viral/bacterial/fungal pneumonia
+cohen_ieee8023,Pneumonia/Bacterial/Legionella,Other Pneumonia,2,Non-COVID viral/bacterial/fungal pneumonia
+cohen_ieee8023,Pneumonia/Lipoid,Other Pneumonia,2,Non-COVID viral/bacterial/fungal pneumonia
+cohen_ieee8023,Pneumonia/Viral/Varicella,Other Pneumonia,2,Non-COVID viral/bacterial/fungal pneumonia
+cohen_ieee8023,Pneumonia/Bacterial,Other Pneumonia,2,Non-COVID viral/bacterial/fungal pneumonia
+cohen_ieee8023,Pneumonia/Bacterial/Mycoplasma,Other Pneumonia,2,Non-COVID viral/bacterial/fungal pneumonia
+cohen_ieee8023,Pneumonia/Viral/Influenza,Other Pneumonia,2,Non-COVID viral/bacterial/fungal pneumonia
+cohen_ieee8023,Pneumonia/Viral/Influenza/H1N1,Other Pneumonia,2,Non-COVID viral/bacterial/fungal pneumonia
+cohen_ieee8023,Pneumonia/Fungal/Aspergillosis,Other Pneumonia,2,Non-COVID viral/bacterial/fungal pneumonia
+cohen_ieee8023,Pneumonia/Viral/Herpes,Other Pneumonia,2,Non-COVID viral/bacterial/fungal pneumonia
+cohen_ieee8023,Pneumonia/Aspiration,Other Pneumonia,2,Non-COVID viral/bacterial/fungal pneumonia
+cohen_ieee8023,Pneumonia/Bacterial/Nocardia,Other Pneumonia,2,Non-COVID viral/bacterial/fungal pneumonia
+cohen_ieee8023,Pneumonia/Viral/MERS-CoV,Other Pneumonia,2,Non-COVID viral/bacterial/fungal pneumonia
+cohen_ieee8023,Pneumonia/Bacterial/Staphylococcus/MRSA,Other Pneumonia,2,Non-COVID viral/bacterial/fungal pneumonia
+actualmed,COVID-19,COVID-19,1,Explicit COVID-19 finding in Actualmed
+figure1,COVID-19,COVID-19,1,Explicit COVID-19 finding in Figure1
+figure1,Pneumonia,Other Pneumonia,2,Explicit non-COVID Pneumonia in Figure1
+nlm_montgomery,normal (0),Normal,0,Verified normal screening radiograph in Montgomery County CXR Set
+nlm_shenzhen,normal (0),Normal,0,Verified normal screening radiograph in Shenzhen Hospital CXR Set
+midrc_ricord_1c,COVID-19_DETECTED_WITH_RADIOLOGIST_OPACITY,COVID-19,1,RT-PCR DETECTED + thoracic radiologist positive CXR opacity annotation
+nih_cxr14,No Finding (RSNA_0),Normal,0,NIH No Finding cross-verified with RSNA normal control candidate group
+nih_cxr14,Infiltration|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Edema|Effusion|Infiltration|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Nodule|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Consolidation|Hernia|Infiltration|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Effusion|Hernia|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Hernia|Infiltration|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Edema|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Infiltration|Pleural_Thickening|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Edema|Infiltration|Pleural_Thickening|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Mass|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Effusion|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Consolidation|Edema|Infiltration|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Edema|Infiltration|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Effusion|Infiltration|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Effusion|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Edema|Effusion|Infiltration|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Consolidation|Effusion|Infiltration|Mass|Nodule|Pleural_Thickening|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Edema|Infiltration|Mass|Pneumonia|Pneumothorax,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Effusion|Infiltration|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Emphysema|Pneumonia|Pneumothorax,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Nodule|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Infiltration|Mass|Nodule|Pleural_Thickening|Effusion|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Cardiomegaly|Consolidation|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Cardiomegaly|Effusion|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Effusion|Infiltration|Pleural_Thickening|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Consolidation|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Consolidation|Infiltration|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Infiltration|Mass|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Pleural_Thickening|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Infiltration|Nodule|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Consolidation|Effusion|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Consolidation|Infiltration|Pleural_Thickening|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Infiltration|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Edema|Pneumonia|Infiltration,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Cardiomegaly|Consolidation|Effusion|Infiltration|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Infiltration|Pneumonia|Pneumothorax,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Emphysema|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Effusion|Infiltration|Mass|Nodule|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Edema|Effusion|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Mass|Nodule|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Consolidation|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Emphysema|Pneumothorax|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Edema|Emphysema|Infiltration|Mass|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Effusion|Pneumonia|Pneumothorax,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Pneumonia|Pneumothorax,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Edema|Infiltration|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Edema|Effusion|Pleural_Thickening|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Cardiomegaly|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Effusion|Mass|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Infiltration|Mass|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Effusion|Pneumothorax|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Consolidation|Edema|Effusion|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Consolidation|Edema|Infiltration|Pleural_Thickening|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Consolidation|Nodule|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Consolidation|Infiltration|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Consolidation|Effusion|Infiltration|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Consolidation|Mass|Pneumonia|Pneumothorax,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Edema|Infiltration|Mass|Nodule|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Edema|Pleural_Thickening|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Consolidation|Effusion|Infiltration|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Fibrosis|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Effusion|Pneumonia|Pneumothorax,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Effusion|Fibrosis|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Effusion|Infiltration|Pneumonia|Pneumothorax,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Infiltration|Pleural_Thickening|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Cardiomegaly|Effusion|Infiltration|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Emphysema|Mass|Pneumonia|Pneumothorax,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Infiltration|Pneumothorax|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Consolidation|Effusion|Mass|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Mass|Nodule|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Consolidation|Edema|Effusion|Infiltration|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Edema|Nodule|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Effusion|Mass|Pneumonia|Pneumothorax,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Consolidation|Edema|Effusion|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Consolidation|Infiltration|Mass|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Consolidation|Edema|Infiltration|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Effusion|Nodule|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Consolidation|Emphysema|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Cardiomegaly|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Effusion|Mass|Nodule|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Effusion|Infiltration|Mass|Pleural_Thickening|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Edema|Infiltration|Mass|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Edema|Mass|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Cardiomegaly|Effusion|Infiltration|Mass|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Edema|Effusion|Infiltration|Mass|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Edema|Infiltration|Nodule|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Effusion|Infiltration|Mass|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Edema|Emphysema|Infiltration|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Cardiomegaly|Edema|Effusion|Infiltration|Mass|Pleural_Thickening|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Atelectasis|Consolidation|Edema|Pneumonia,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Nodule|Pneumonia|Mass,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+nih_cxr14,Edema|Infiltration|Pneumonia|Pneumothorax,Other Pneumonia,2,Explicit NIH Pneumonia label (adult frontal)
+covidgr_1_0,COVID-19 Positive (RT-PCR<=24h),COVID-19,1,COVIDGR-1.0 Hospital San Cecilio (COVID-19 Positive (RT-PCR<=24h))
+covidgr_1_0,Negative (RT-PCR),Normal,0,COVIDGR-1.0 Hospital San Cecilio (Negative (RT-PCR))

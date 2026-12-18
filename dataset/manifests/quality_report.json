@@ -1,0 +1,49 @@
+{
+  "critical_gates_passed": true,
+  "total_included_images": 3448,
+  "total_excluded_images": 685,
+  "total_duplicate_audit_rows": 118,
+  "checks": {
+    "1_image_readability_pass": true,
+    "2_file_integrity_sha256_present": true,
+    "3_no_missing_files": true,
+    "4_no_exact_duplicates_in_final": true,
+    "5_valid_canonical_labels_only": true,
+    "6_missing_patient_ids_tracked": {
+      "covidgr_1_0": 852
+    },
+    "7_class_distribution": {
+      "Normal": 1656,
+      "COVID-19": 1049,
+      "Other Pneumonia": 743
+    },
+    "8_source_distribution": {
+      "nih_cxr14": 1554,
+      "covidgr_1_0": 852,
+      "cohen_ieee8023": 465,
+      "midrc_ricord_1c": 254,
+      "nlm_shenzhen": 150,
+      "nlm_montgomery": 80,
+      "actualmed": 58,
+      "figure1": 35
+    },
+    "9_split_distribution": {
+      "train": 1854,
+      "external_test": 852,
+      "validation": 371,
+      "internal_test": 371
+    },
+    "10_zero_patient_overlap_across_splits": true,
+    "11_all_processed_images_224x224_rgb": true,
+    "12_zero_corrupted_images": true,
+    "13_zero_unexpected_formats": true
+  },
+  "overlap_pairs": {},
+  "errors": {
+    "missing_raw": [],
+    "missing_proc": [],
+    "corrupt_proc": [],
+    "wrong_dims": [],
+    "unexpected_formats": []
+  }
+}
