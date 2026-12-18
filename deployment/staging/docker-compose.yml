@@ -1,0 +1,16 @@
+# Isolated Staging Unified Compose Stack — Runs Codex product/ + Nginx edge proxy locally
+services:
+  radarx:
+    build:
+      context: ../..
+      dockerfile: deployment/staging/Dockerfile
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env.production.example
+    environment:
+      PORT: "8080"
+      RX_MODEL: V1
+    mem_limit: 2g
+    cpus: "2.0"
+    restart: unless-stopped

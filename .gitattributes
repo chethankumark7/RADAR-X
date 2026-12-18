@@ -1,0 +1,3 @@
+# Ensure Linux container shell scripts and Nginx templates always check out with LF endings
+*.sh text eol=lf
+*.template text eol=lf

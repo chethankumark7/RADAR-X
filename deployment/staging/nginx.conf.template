@@ -1,0 +1,66 @@
+worker_processes 1;
+pid /tmp/nginx.pid;
+error_log /dev/stderr warn;
+
+events {
+    worker_connections 256;
+}
+
+http {
+    include       /etc/nginx/mime.types;
+    default_type  application/octet-stream;
+    access_log    /dev/stdout;
+
+    client_body_temp_path /tmp/client_temp;
+    proxy_temp_path       /tmp/proxy_temp;
+    fastcgi_temp_path     /tmp/fastcgi_temp;
+    uwsgi_temp_path       /tmp/uwsgi_temp;
+    scgi_temp_path        /tmp/scgi_temp;
+
+    sendfile on;
+    tcp_nopush on;
+    keepalive_timeout 65;
+
+    # Edge same-origin verification before adapting Host/Origin for unmodified product/server.py
+    map $http_origin $rx_origin_host {
+        ""                  "";
+        ~^https?://([^/]+)$ $1;
+        default             "__INVALID__";
+    }
+
+    map "$rx_origin_host|$http_host" $rx_reject_origin {
+        ~^\|                0;
+        ~^([^|]+)\|\1$      0;
+        default             1;
+    }
+
+    server {
+        listen ${PORT} default_server;
+        server_name _;
+
+        client_max_body_size 26m;
+
+        add_header X-Content-Type-Options "nosniff" always;
+        add_header X-Frame-Options "SAMEORIGIN" always;
+        add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+
+        location / {
+            if ($http_sec_fetch_site = "cross-site") {
+                return 403 '{"detail":"Cross-site request blocked"}';
+            }
+            if ($rx_reject_origin = 1) {
+                return 403 '{"detail":"Origin mismatch blocked"}';
+            }
+
+            proxy_pass http://127.0.0.1:8742;
+            proxy_http_version 1.1;
+            proxy_set_header Host 127.0.0.1:8742;
+            proxy_set_header Origin http://127.0.0.1:8742;
+            proxy_set_header X-Real-IP $remote_addr;
+            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_set_header X-Forwarded-Proto $scheme;
+            proxy_read_timeout 90s;
+            proxy_send_timeout 30s;
+        }
+    }
+}

@@ -1,0 +1,48 @@
+# Isolated Staging Template — Proposed GitHub Actions CI (.github/workflows/ci.yml)
+name: RADAR-X CI & Hygiene Gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  repo-hygiene-and-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Reject oversized tracked files (> 50 MB), forbidden secrets, or env dirs
+        run: |
+          python3 - <<'EOF'
+          from pathlib import Path
+          bad = []
+          forbidden_parts = {'product/env', 'node_modules', '.venv', 'dataset/raw', 'dataset/sources', 'dataset/processed', 'dataset/final'}
+          for p in Path('.').rglob('*'):
+              if '.git' in p.parts:
+                  continue
+              rel = p.as_posix()
+              if any(rel == fp or rel.startswith(fp + '/') for fp in forbidden_parts):
+                  bad.append((rel, 'FORBIDDEN_DIRECTORY'))
+                  continue
+              if p.is_file():
+                  sz_mb = p.stat().st_size / (1024 * 1024)
+                  if sz_mb > 50:
+                      bad.append((rel, round(sz_mb, 2)))
+                  if p.name == '.env' or p.suffix in {'.pem', '.key'}:
+                      bad.append((rel, 'FORBIDDEN_SECRET_FILE'))
+          assert not bad, f'Hygiene violation: {bad[:20]}'
+          print('Hygiene check passed.')
+          EOF
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Verify Python syntax across product/, dataset/, and deployment scripts
+        run: |
+          python3 -m py_compile product/server.py product/engine.py dataset/scripts/*.py deployment/staging/scripts/*.py
+          if [ -d artifacts/RADAR-X-V1 ]; then
+            python3 deployment/staging/scripts/verify_model_bundle.py --model-dir artifacts/RADAR-X-V1
+          fi
