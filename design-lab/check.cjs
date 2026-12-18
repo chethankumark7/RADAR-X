@@ -1,0 +1,31 @@
+const {chromium}=require('playwright-core')
+;(async()=>{
+const b=await chromium.launch({executablePath:process.env.LOCALAPPDATA+'/ms-playwright/chromium_headless_shell-1228/chrome-headless-shell-win64/chrome-headless-shell.exe'})
+try{
+let p=await b.newPage({viewport:{width:1440,height:900}})
+p.on('pageerror',e=>console.error(e));p.on('response',r=>{if(r.status()>=400&&!r.url().includes('shots'))console.log(r.url())})
+const click=s=>p.locator('[data-do="'+s+'"]').first().click({timeout:3500})
+for(let a of 'ABCDE'){
+await p.setViewportSize({width:1440,height:900})
+await p.goto('http://127.0.0.1:8731/#'+a+'/home')
+await p.waitForSelector('canvas',{timeout:4000})
+await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(1300)
+console.log(a,await p.evaluate(()=>[document.body.scrollHeight,document.querySelector('canvas').width]))
+await p.screenshot({path:'shots/'+a+'.jpg',quality:91})
+await click('scan');await click('heat');await p.waitForSelector('.map');await p.waitForTimeout(450)
+await p.screenshot({path:'shots/'+a+'-study.jpg',quality:85})
+await click('atlas');await p.waitForSelector('#region')
+for(let i=0;i<10;i++)await p.selectOption('#region',String(i))
+await p.selectOption('#region','8')
+let rect=await p.locator('canvas').boundingBox()
+await p.mouse.move(rect.x+130,rect.y+155);await p.mouse.down();await p.mouse.move(rect.x+230,rect.y+195,{steps:4});await p.mouse.up()
+await p.selectOption('#layers','1');await p.selectOption('#layers','2');await p.selectOption('#layers','0')
+await click('+');await click('reset');await click('ask');await click('why');await click('close');await click('report');await click('close')
+await p.setViewportSize({width:390,height:844});await p.mouse.move(380,840);await click('home');await p.mouse.move(380,840);await p.waitForTimeout(1050)
+console.log('overflow',await p.evaluate(()=>Array.from(document.querySelectorAll('canvas,button,select,h1')).filter(x=>x.getBoundingClientRect().right>391).map(x=>x.innerText)))
+await p.screenshot({path:'shots/'+a+'-mobile.jpg',fullPage:true})
+}
+await click('upload');await p.setInputFiles('input','chest.png');await p.waitForSelector('.plate img',{timeout:4000});await click('gallery');await p.waitForSelector('article')
+await p.setViewportSize({width:1000,height:760});await p.waitForTimeout(400);await p.screenshot({path:'shots/gallery.jpg',fullPage:true})
+}finally{await b.close()}
+})()

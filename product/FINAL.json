@@ -1,0 +1,18 @@
+{
+  "config/calibration_config.json": "57f8086bc143022c9135f4c60a50493fd8c7df99be0a35508f915c085c0707b5",
+  "config/class_mapping.json": "fd3d6c714e9c15cfd819934f308505c6453dbbea199daffc09b0180d22522558",
+  "config/model_config.json": "97ae09e24e1e025f88b090569ef268c215f52851e46cc82dd484dd1972981692",
+  "config/preprocessing_config.json": "5ab265eeee7cebe4cafdaac193da3af428f44651b4bb0ba82f3fd696987d3251",
+  "models/radarx_densenet121.onnx": "3ac3380fe7657f2a20a17afd97a01e0671fe195eec748f6c76f98ea46e5e1322",
+  "models/radarx_densenet121.onnx.data": "63fe90823d44d084fa1d63934f7a8a139e69f1c7128ac06fba715011b5ca4768",
+  "models/radarx_densenet121.pth": "07d62cdaacb20660b9372003879fb3775564ce1283fbf7120aebd1ba96b97653",
+  "reports/MODEL_CARD.md": "49dfde7139bffdc32307286d515b17a014ae980e8f3fbedd1268ba51cef6408a",
+  "reports/baseline_comparison.json": "e1028865177aaa5364952d372be8177590c4a7c0d2df5d63b70270edb8031985",
+  "reports/domain_generalization_report.json": "8c41a54b6d19fa8f8da3cc52e1618e47c81128ff0cb2f963d00b4183b5547d85",
+  "reports/evaluation_metrics.json": "e31bd5a6118d337b7b69cc0877cf53408b5bb718a626341b3634717aeca72768",
+  "reports/training_history.csv": "6fed46a86ba4b041ddcf4c569e4e80fcfa1e4fc9a1bbc84d7e5d0650e7e76f96",
+  "visualizations/evaluation_summary.png": "9ccd1dadcf2fdcbdf61af7f826d678be4fd0792c63cbd8dc629d8b99be96b163",
+  "visualizations/gradcam_panel.png": "2e7c716f9158fedb283e6a111fefe9801e92e8db4bf97ca18a136306f26a4a47",
+  "visualizations/training_curves.png": "04c11dc594f06912a04bd5b5d3fca0041752087419692afeea2b6e289b9a42f1",
+  "RELEASE_MANIFEST.json": "77e599c20b136d224cec1a8d919c551f0e442fff30de2e76de898e5ad9ab83a2"
+}
