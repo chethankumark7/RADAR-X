@@ -1,0 +1,7 @@
+{
+  "method": "temperature_scaling_validation_nll",
+  "temperature": 1.1765317916870117,
+  "low_confidence_threshold": 0.6,
+  "val_ece_before": 0.0437464903317965,
+  "val_ece_after": 0.02160105798794673
+}

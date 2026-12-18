@@ -1,0 +1,36 @@
+{
+  "architecture": "densenet121",
+  "num_classes": 3,
+  "checkpoint_file": "models/radarx_densenet121.pth",
+  "checkpoint_sha256": "ba3ccfe53d2b027315ad7a3e91e56b7aa612fc8268ec289dcce16dadd5da25ee",
+  "onnx_status": {
+    "exported": true,
+    "max_abs_diff": 9.5367431640625e-07,
+    "error": null
+  },
+  "training_config": {
+    "experiment_name": "radarx_densenet121_rx_train_001",
+    "architecture": "densenet121",
+    "num_classes": 3,
+    "image_size": 224,
+    "batch_size": 32,
+    "seed": 42,
+    "optimizer": "AdamW",
+    "head_lr": 0.001,
+    "finetune_lr": 0.0001,
+    "head_epochs": 5,
+    "finetune_max_epochs": 25,
+    "early_stopping_patience": 5,
+    "weight_decay": 0.0001,
+    "mixed_precision": true,
+    "sampling_mode": "standard",
+    "use_class_weights_in_loss": false,
+    "run_source_aware_val_comparison": true,
+    "source_compare_epochs": 3,
+    "low_confidence_threshold": 0.6,
+    "bootstrap_resamples": 1000,
+    "num_workers": 4,
+    "resume_from_checkpoint": true,
+    "allow_random_init_if_offline": false
+  }
+}

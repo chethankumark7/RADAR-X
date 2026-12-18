@@ -1,0 +1,697 @@
+{
+  "validation": {
+    "accuracy": 0.7033846153846154,
+    "balanced_accuracy": 0.6731572753271685,
+    "macro_f1": 0.6542845243131284,
+    "ece": 0.02160105798794673,
+    "brier": 0.3946869671344757
+  },
+  "internal_test": {
+    "n_images": 371,
+    "accuracy": 0.7951482479784366,
+    "balanced_accuracy": 0.7820327496198759,
+    "macro_f1": 0.790352183713919,
+    "weighted_f1": 0.7965144955863669,
+    "macro_roc_auc_ovr": 0.9268741701902764,
+    "ece_uncalibrated": 0.07014816083676731,
+    "ece_calibrated": 0.07279438696138942,
+    "brier_uncalibrated": 0.29261112213134766,
+    "brier_calibrated": 0.2878083288669586,
+    "confusion_matrix": [
+      [
+        151,
+        1,
+        25
+      ],
+      [
+        6,
+        71,
+        12
+      ],
+      [
+        27,
+        5,
+        73
+      ]
+    ],
+    "per_class": {
+      "Normal": {
+        "precision": 0.8206521739130435,
+        "recall_sensitivity": 0.8531073446327684,
+        "specificity": 0.8298969072164949,
+        "f1": 0.8365650969529086,
+        "support": 177,
+        "roc_auc_ovr": 0.9253305375968315,
+        "pr_auc_ovr": 0.9234368483619804
+      },
+      "COVID-19": {
+        "precision": 0.922077922077922,
+        "recall_sensitivity": 0.797752808988764,
+        "specificity": 0.9787234042553191,
+        "f1": 0.8554216867469879,
+        "support": 89,
+        "roc_auc_ovr": 0.9813929396764683,
+        "pr_auc_ovr": 0.9305503122972368
+      },
+      "Other Pneumonia": {
+        "precision": 0.6636363636363637,
+        "recall_sensitivity": 0.6952380952380952,
+        "specificity": 0.8609022556390977,
+        "f1": 0.6790697674418604,
+        "support": 105,
+        "roc_auc_ovr": 0.8738990332975295,
+        "pr_auc_ovr": 0.7365180427477221
+      }
+    },
+    "per_source": [
+      {
+        "source_dataset": "actualmed",
+        "n_images": 8,
+        "accuracy": 1.0,
+        "macro_f1": null,
+        "mean_conf": 0.9288488626480103
+      },
+      {
+        "source_dataset": "cohen_ieee8023",
+        "n_images": 66,
+        "accuracy": 0.6666666666666666,
+        "macro_f1": 0.46635367762128327,
+        "mean_conf": 0.7563953995704651
+      },
+      {
+        "source_dataset": "figure1",
+        "n_images": 5,
+        "accuracy": 1.0,
+        "macro_f1": null,
+        "mean_conf": 0.9229930639266968
+      },
+      {
+        "source_dataset": "midrc_ricord_1c",
+        "n_images": 36,
+        "accuracy": 0.8888888888888888,
+        "macro_f1": null,
+        "mean_conf": 0.8641521334648132
+      },
+      {
+        "source_dataset": "nih_cxr14",
+        "n_images": 222,
+        "accuracy": 0.7747747747747747,
+        "macro_f1": 0.5052558537809667,
+        "mean_conf": 0.8163048624992371
+      },
+      {
+        "source_dataset": "nlm_montgomery",
+        "n_images": 12,
+        "accuracy": 1.0,
+        "macro_f1": null,
+        "mean_conf": 0.9710588455200195
+      },
+      {
+        "source_dataset": "nlm_shenzhen",
+        "n_images": 22,
+        "accuracy": 1.0,
+        "macro_f1": null,
+        "mean_conf": 0.965275764465332
+      }
+    ],
+    "per_hospital": [
+      {
+        "hospital_id": "Australia",
+        "n_images": 1,
+        "accuracy": 0.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Austria",
+        "n_images": 3,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Barcelona, Spain",
+        "n_images": 1,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Boca Raton, Florida , United States",
+        "n_images": 1,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Calgary, Canada",
+        "n_images": 1,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Canterbury, United Kingdom",
+        "n_images": 1,
+        "accuracy": 0.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Chicago, United States",
+        "n_images": 1,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Doha, Qatar",
+        "n_images": 1,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Edinburgh, United Kingdom",
+        "n_images": 3,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Florida, United States",
+        "n_images": 3,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Hong Kong",
+        "n_images": 2,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Hospital Universitario Doctor Peset, Valencia, Spain",
+        "n_images": 5,
+        "accuracy": 0.8,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Hospital Universitario Severo Ochoa, Madrid, Spain",
+        "n_images": 1,
+        "accuracy": 0.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Hospital de S\u00e3o Jos\u00e9, Portugal",
+        "n_images": 1,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Hospital of Wuhan University, Wuhan, China",
+        "n_images": 2,
+        "accuracy": 0.5,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Italy",
+        "n_images": 5,
+        "accuracy": 0.2,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Malta",
+        "n_images": 2,
+        "accuracy": 0.5,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Melbourne, Australia",
+        "n_images": 4,
+        "accuracy": 0.75,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Milan, Italy",
+        "n_images": 4,
+        "accuracy": 0.75,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Netanya, Israel",
+        "n_images": 2,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Pakistan",
+        "n_images": 1,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Portugal",
+        "n_images": 3,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Rome, Italy",
+        "n_images": 1,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "San Lazaro Hospital, Manila, Philippines",
+        "n_images": 1,
+        "accuracy": 0.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Singapore",
+        "n_images": 1,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "South Korea",
+        "n_images": 1,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Spain",
+        "n_images": 1,
+        "accuracy": 0.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Tabriz, Iran",
+        "n_images": 1,
+        "accuracy": 0.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Tongji Medical College, Wuhan, Hubei Province, China",
+        "n_images": 1,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Turin, Italy",
+        "n_images": 2,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "United Kingdom",
+        "n_images": 1,
+        "accuracy": 0.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "University of California Irvine, Orange, California, United States",
+        "n_images": 2,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Valencia, Spain",
+        "n_images": 2,
+        "accuracy": 0.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "Viborg, Denmark",
+        "n_images": 1,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "actualmed_network",
+        "n_images": 8,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "cohen_ieee8023",
+        "n_images": 3,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "figure1_platform",
+        "n_images": 5,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "midrc_ricord_multi_site",
+        "n_images": 36,
+        "accuracy": 0.8888888888888888,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "montgomery_county_md_dhhs",
+        "n_images": 12,
+        "accuracy": 1.0,
+        "macro_f1": null
+      },
+      {
+        "hospital_id": "nih_clinical_center_bethesda",
+        "n_images": 222,
+        "accuracy": 0.7747747747747747,
+        "macro_f1": 0.5052558537809667
+      },
+      {
+        "hospital_id": "shenzhen_no3_hospital",
+        "n_images": 22,
+        "accuracy": 1.0,
+        "macro_f1": null
+      }
+    ],
+    "selective_prediction_curve": [
+      {
+        "threshold": 0.5,
+        "coverage": 0.9757412398921833,
+        "retained_accuracy": 0.8093922651933702,
+        "retained_count": 362
+      },
+      {
+        "threshold": 0.55,
+        "coverage": 0.9326145552560647,
+        "retained_accuracy": 0.8236994219653179,
+        "retained_count": 346
+      },
+      {
+        "threshold": 0.6,
+        "coverage": 0.8840970350404312,
+        "retained_accuracy": 0.8384146341463414,
+        "retained_count": 328
+      },
+      {
+        "threshold": 0.65,
+        "coverage": 0.8436657681940701,
+        "retained_accuracy": 0.8466453674121406,
+        "retained_count": 313
+      },
+      {
+        "threshold": 0.7,
+        "coverage": 0.7735849056603774,
+        "retained_accuracy": 0.8710801393728222,
+        "retained_count": 287
+      },
+      {
+        "threshold": 0.75,
+        "coverage": 0.7088948787061995,
+        "retained_accuracy": 0.8783269961977186,
+        "retained_count": 263
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.6442048517520216,
+        "retained_accuracy": 0.8870292887029289,
+        "retained_count": 239
+      },
+      {
+        "threshold": 0.85,
+        "coverage": 0.5363881401617251,
+        "retained_accuracy": 0.9195979899497487,
+        "retained_count": 199
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.444743935309973,
+        "retained_accuracy": 0.9454545454545454,
+        "retained_count": 165
+      }
+    ],
+    "bootstrap_95ci": {
+      "n_groups": 267,
+      "n_resamples": 1000,
+      "accuracy_95ci": [
+        0.75,
+        0.8381575345774228
+      ],
+      "balanced_accuracy_95ci": [
+        0.7342927815467442,
+        0.8295898107758329
+      ],
+      "macro_f1_95ci": [
+        0.7418841627599518,
+        0.8337717929684363
+      ]
+    }
+  },
+  "polcovid_holdout": {
+    "n_images": 1051,
+    "accuracy": 0.5185537583254044,
+    "balanced_accuracy": 0.5194461870063858,
+    "macro_f1": 0.5079691017058835,
+    "weighted_f1": 0.5239368447121365,
+    "macro_roc_auc_ovr": 0.7043563397382083,
+    "ece_uncalibrated": 0.19673736258759938,
+    "ece_calibrated": 0.16190544227324247,
+    "brier_uncalibrated": 0.6613041162490845,
+    "brier_calibrated": 0.6405220627784729,
+    "confusion_matrix": [
+      [
+        155,
+        27,
+        94
+      ],
+      [
+        186,
+        262,
+        62
+      ],
+      [
+        29,
+        108,
+        128
+      ]
+    ],
+    "per_class": {
+      "Normal": {
+        "precision": 0.4189189189189189,
+        "recall_sensitivity": 0.5615942028985508,
+        "specificity": 0.7225806451612903,
+        "f1": 0.47987616099071206,
+        "support": 276,
+        "roc_auc_ovr": 0.7250303880317905,
+        "pr_auc_ovr": 0.4055297288974983
+      },
+      "COVID-19": {
+        "precision": 0.6599496221662469,
+        "recall_sensitivity": 0.5137254901960784,
+        "specificity": 0.7504621072088724,
+        "f1": 0.577728776185226,
+        "support": 510,
+        "roc_auc_ovr": 0.67408212823022,
+        "pr_auc_ovr": 0.6459903017324722
+      },
+      "Other Pneumonia": {
+        "precision": 0.4507042253521127,
+        "recall_sensitivity": 0.4830188679245283,
+        "specificity": 0.8015267175572519,
+        "f1": 0.4663023679417122,
+        "support": 265,
+        "roc_auc_ovr": 0.7139565029526141,
+        "pr_auc_ovr": 0.49367232554105694
+      }
+    },
+    "per_source": [
+      {
+        "source_dataset": "polcovid",
+        "n_images": 1051,
+        "accuracy": 0.5185537583254044,
+        "macro_f1": 0.5079691017058835,
+        "mean_conf": 0.6737498641014099
+      }
+    ],
+    "per_hospital": [
+      {
+        "hospital_id": "polcovid_Centralny Szpital Kliniczny Gda\u0144skiego Uniwersytetu Medycznego",
+        "n_images": 207,
+        "accuracy": 0.6618357487922706,
+        "macro_f1": 0.4672845636102836
+      },
+      {
+        "hospital_id": "polcovid_Collegium Medicum UJ Krakow",
+        "n_images": 343,
+        "accuracy": 0.37026239067055394,
+        "macro_f1": 0.26652608025202507
+      },
+      {
+        "hospital_id": "polcovid_Kujawsko-Pomorskie Centrum Pulmonologii w Bydgoszczy",
+        "n_images": 267,
+        "accuracy": 0.5355805243445693,
+        "macro_f1": 0.5027989877649968
+      },
+      {
+        "hospital_id": "polcovid_Szpital Specjalistyczny Nr 1 w Bytomiu",
+        "n_images": 165,
+        "accuracy": 0.593939393939394,
+        "macro_f1": 0.5528368812997685
+      },
+      {
+        "hospital_id": "polcovid_Zak\u0142ad Diagnostyki Obrazowej",
+        "n_images": 69,
+        "accuracy": 0.5797101449275363,
+        "macro_f1": 0.5706091014831993
+      }
+    ],
+    "selective_prediction_curve": [
+      {
+        "threshold": 0.5,
+        "coverage": 0.8411037107516651,
+        "retained_accuracy": 0.5328054298642534,
+        "retained_count": 884
+      },
+      {
+        "threshold": 0.55,
+        "coverage": 0.7335870599429115,
+        "retained_accuracy": 0.5460440985732814,
+        "retained_count": 771
+      },
+      {
+        "threshold": 0.6,
+        "coverage": 0.6317792578496669,
+        "retained_accuracy": 0.5542168674698795,
+        "retained_count": 664
+      },
+      {
+        "threshold": 0.65,
+        "coverage": 0.527117031398668,
+        "retained_accuracy": 0.5685920577617328,
+        "retained_count": 554
+      },
+      {
+        "threshold": 0.7,
+        "coverage": 0.44433872502378685,
+        "retained_accuracy": 0.5738758029978587,
+        "retained_count": 467
+      },
+      {
+        "threshold": 0.75,
+        "coverage": 0.3425309229305423,
+        "retained_accuracy": 0.5833333333333334,
+        "retained_count": 360
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.2597526165556613,
+        "retained_accuracy": 0.5714285714285714,
+        "retained_count": 273
+      },
+      {
+        "threshold": 0.85,
+        "coverage": 0.170313986679353,
+        "retained_accuracy": 0.5810055865921788,
+        "retained_count": 179
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.08563273073263558,
+        "retained_accuracy": 0.6222222222222222,
+        "retained_count": 90
+      }
+    ],
+    "bootstrap_95ci": {
+      "n_groups": 1051,
+      "n_resamples": 1000,
+      "accuracy_95ci": [
+        0.48810656517602286,
+        0.5509039010466222
+      ],
+      "balanced_accuracy_95ci": [
+        0.4881979456407179,
+        0.5507237255470119
+      ],
+      "macro_f1_95ci": [
+        0.4781554970126247,
+        0.5392807782249635
+      ]
+    }
+  },
+  "external_test_covidgr": {
+    "n_images": 852,
+    "three_class_exact_accuracy": 0.37089201877934275,
+    "covid_3cls_recall": 0.19014084507042253,
+    "normal_3cls_recall": 0.5516431924882629,
+    "other_pneumonia_drift_count": 427,
+    "other_pneumonia_drift_rate": 0.5011737089201878,
+    "two_class_covid_vs_normal_accuracy": 0.6654929577464789,
+    "two_class_roc_auc": 0.7592904846921907,
+    "ece_calibrated_3cls": 0.327057728290278,
+    "confusion_matrix_2x3": [
+      [
+        235,
+        23,
+        168
+      ],
+      [
+        86,
+        81,
+        259
+      ]
+    ]
+  },
+  "grouped_cv": {
+    "executed": true,
+    "reason": null,
+    "folds": [
+      {
+        "fold": 0,
+        "n_val": 1254,
+        "hospitals": [
+          "polcovid_Katedra I Oddzia\u0142 Kliniczny Chor\u00f3b Zaka\u017anych i Hepatologii",
+          "polcovid_Szpital Czerniakowski w Warszawie",
+          "polcovid_Zak\u0142ad Diagnostyki Obrazowej Szpital \u015al\u0105ski w Cieszynie"
+        ],
+        "macro_f1": 0.5869499554433397,
+        "balanced_accuracy": 0.6080204698625752,
+        "per_class_recall": {
+          "Normal": 0.7961711711711712,
+          "COVID-19": 0.38461538461538464,
+          "Other Pneumonia": 0.6432748538011696
+        },
+        "worst_hospital_macro_f1": 0.20817369093231164,
+        "duration_min": 4.394835929075877
+      },
+      {
+        "fold": 1,
+        "n_val": 1091,
+        "hospitals": [
+          "polcovid_Centralny Szpital Kliniczny MSWiA Warszawa",
+          "polcovid_Narodowy Instytut Onkologii",
+          "polcovid_Slaski Uniwersytet Medyczny w Katowicach",
+          "polcovid_Szpital Rejonowy w Raciborzu",
+          "polcovid_Uniwersytecki Szpital Kliniczny w Opolu"
+        ],
+        "macro_f1": 0.4404696832397455,
+        "balanced_accuracy": 0.5413797626073841,
+        "per_class_recall": {
+          "Normal": 0.4117647058823529,
+          "COVID-19": 0.45962732919254656,
+          "Other Pneumonia": 0.7527472527472527
+        },
+        "worst_hospital_macro_f1": 0.22751322751322753,
+        "duration_min": 4.387179895242055
+      },
+      {
+        "fold": 2,
+        "n_val": 1389,
+        "hospitals": [
+          "polcovid_Przychodnia Specjalistyczna Prognostic w Knurowie",
+          "polcovid_Wojewodzki Szpital Specjalistyczny im. J.Gromkowskiego we Wroclawiu"
+        ],
+        "macro_f1": 0.4267642683695616,
+        "balanced_accuracy": 0.45845760582753203,
+        "per_class_recall": {
+          "Normal": 0.863013698630137,
+          "COVID-19": 0.18032786885245902,
+          "Other Pneumonia": 0.33203125
+        },
+        "worst_hospital_macro_f1": 0.4303535904571594,
+        "duration_min": 3.428706343968709
+      }
+    ],
+    "macro_f1_mean": 0.48472796901754894,
+    "macro_f1_std": 0.07249809413962494,
+    "balanced_acc_mean": 0.5359526127658304,
+    "worst_fold_macro_f1": 0.4267642683695616
+  }
+}

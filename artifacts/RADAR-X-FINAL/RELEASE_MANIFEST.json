@@ -1,0 +1,90 @@
+{
+  "mission": "RX-FINAL-001",
+  "elapsed_minutes": 37.23,
+  "files": [
+    {
+      "path": "config/calibration_config.json",
+      "bytes": 204,
+      "sha256": "57f8086bc143022c9135f4c60a50493fd8c7df99be0a35508f915c085c0707b5"
+    },
+    {
+      "path": "config/class_mapping.json",
+      "bytes": 431,
+      "sha256": "fd3d6c714e9c15cfd819934f308505c6453dbbea199daffc09b0180d22522558"
+    },
+    {
+      "path": "config/model_config.json",
+      "bytes": 1241,
+      "sha256": "97ae09e24e1e025f88b090569ef268c215f52851e46cc82dd484dd1972981692"
+    },
+    {
+      "path": "config/preprocessing_config.json",
+      "bytes": 235,
+      "sha256": "5ab265eeee7cebe4cafdaac193da3af428f44651b4bb0ba82f3fd696987d3251"
+    },
+    {
+      "path": "models/radarx_densenet121.onnx",
+      "bytes": 976676,
+      "sha256": "3ac3380fe7657f2a20a17afd97a01e0671fe195eec748f6c76f98ea46e5e1322"
+    },
+    {
+      "path": "models/radarx_densenet121.onnx.data",
+      "bytes": 28072448,
+      "sha256": "63fe90823d44d084fa1d63934f7a8a139e69f1c7128ac06fba715011b5ca4768"
+    },
+    {
+      "path": "models/radarx_densenet121.pth",
+      "bytes": 28432016,
+      "sha256": "07d62cdaacb20660b9372003879fb3775564ce1283fbf7120aebd1ba96b97653"
+    },
+    {
+      "path": "reports/MODEL_CARD.md",
+      "bytes": 554,
+      "sha256": "49dfde7139bffdc32307286d515b17a014ae980e8f3fbedd1268ba51cef6408a"
+    },
+    {
+      "path": "reports/baseline_comparison.json",
+      "bytes": 1467,
+      "sha256": "e1028865177aaa5364952d372be8177590c4a7c0d2df5d63b70270edb8031985"
+    },
+    {
+      "path": "reports/domain_generalization_report.json",
+      "bytes": 3143,
+      "sha256": "8c41a54b6d19fa8f8da3cc52e1618e47c81128ff0cb2f963d00b4183b5547d85"
+    },
+    {
+      "path": "reports/evaluation_metrics.json",
+      "bytes": 18259,
+      "sha256": "e31bd5a6118d337b7b69cc0877cf53408b5bb718a626341b3634717aeca72768"
+    },
+    {
+      "path": "reports/training_history.csv",
+      "bytes": 7066,
+      "sha256": "6fed46a86ba4b041ddcf4c569e4e80fcfa1e4fc9a1bbc84d7e5d0650e7e76f96"
+    },
+    {
+      "path": "visualizations/evaluation_summary.png",
+      "bytes": 113347,
+      "sha256": "9ccd1dadcf2fdcbdf61af7f826d678be4fd0792c63cbd8dc629d8b99be96b163"
+    },
+    {
+      "path": "visualizations/gradcam_panel.png",
+      "bytes": 1548022,
+      "sha256": "2e7c716f9158fedb283e6a111fefe9801e92e8db4bf97ca18a136306f26a4a47"
+    },
+    {
+      "path": "visualizations/training_curves.png",
+      "bytes": 140563,
+      "sha256": "04c11dc594f06912a04bd5b5d3fca0041752087419692afeea2b6e289b9a42f1"
+    }
+  ],
+  "onnx_verification": {
+    "exported": true,
+    "opset": 18,
+    "batch1_max_diff": 1.0728836059570312e-06,
+    "batch2_max_diff": 1.1920928955078125e-06,
+    "external_data_file": true,
+    "error": null
+  },
+  "validation_improved_over_v1": false
+}

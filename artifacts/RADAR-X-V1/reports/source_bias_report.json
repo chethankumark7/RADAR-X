@@ -1,0 +1,104 @@
+{
+  "per_source_internal_test": [
+    {
+      "source_dataset": "actualmed",
+      "n_images": 8,
+      "accuracy": 1.0,
+      "mean_conf_cal": 0.8619430065155029,
+      "low_conf_rate": 0.0
+    },
+    {
+      "source_dataset": "cohen_ieee8023",
+      "n_images": 66,
+      "accuracy": 0.6363636363636364,
+      "mean_conf_cal": 0.6876404881477356,
+      "low_conf_rate": 0.30303030303030304
+    },
+    {
+      "source_dataset": "figure1",
+      "n_images": 5,
+      "accuracy": 1.0,
+      "mean_conf_cal": 0.8542636632919312,
+      "low_conf_rate": 0.2
+    },
+    {
+      "source_dataset": "midrc_ricord_1c",
+      "n_images": 36,
+      "accuracy": 0.9722222222222222,
+      "mean_conf_cal": 0.8494466543197632,
+      "low_conf_rate": 0.05555555555555555
+    },
+    {
+      "source_dataset": "nih_cxr14",
+      "n_images": 222,
+      "accuracy": 0.7882882882882883,
+      "mean_conf_cal": 0.7606383562088013,
+      "low_conf_rate": 0.16216216216216217
+    },
+    {
+      "source_dataset": "nlm_montgomery",
+      "n_images": 12,
+      "accuracy": 1.0,
+      "mean_conf_cal": 0.8736169934272766,
+      "low_conf_rate": 0.0
+    },
+    {
+      "source_dataset": "nlm_shenzhen",
+      "n_images": 22,
+      "accuracy": 0.9545454545454546,
+      "mean_conf_cal": 0.8591886758804321,
+      "low_conf_rate": 0.13636363636363635
+    }
+  ],
+  "projection_internal_test": [
+    {
+      "proj_group": "AP/Portable",
+      "n": 156,
+      "acc": 0.8205128205128205,
+      "mean_conf": 0.7635804414749146
+    },
+    {
+      "proj_group": "Other/Unknown",
+      "n": 22,
+      "acc": 0.9545454545454546,
+      "mean_conf": 0.8673193454742432
+    },
+    {
+      "proj_group": "PA",
+      "n": 193,
+      "acc": 0.772020725388601,
+      "mean_conf": 0.762584924697876
+    }
+  ],
+  "shortcut_probes": [
+    {
+      "perturbation": "border_mask_16px",
+      "accuracy": 0.7681940700808625,
+      "prediction_flip_rate": 0.15363881401617252,
+      "mean_conf": 0.7037046551704407
+    },
+    {
+      "perturbation": "intensity_scale_0.85",
+      "accuracy": 0.8032345013477089,
+      "prediction_flip_rate": 0.07277628032345014,
+      "mean_conf": 0.7835626006126404
+    },
+    {
+      "perturbation": "intensity_scale_1.15",
+      "accuracy": 0.7735849056603774,
+      "prediction_flip_rate": 0.1320754716981132,
+      "mean_conf": 0.7467868328094482
+    }
+  ],
+  "selective_prediction": {
+    "threshold": 0.6,
+    "coverage": 0.8328840970350404,
+    "retained_accuracy": 0.8381877022653722,
+    "low_confidence_count": 62
+  },
+  "source_sampling_validation_comparison": {
+    "baseline_best_val_macro_f1": 0.7496861010648007,
+    "source_balanced_probe_best_val_macro_f1": 0.7699574879328396,
+    "note": "Validation-only comparison; source-aware sampling reduces gradient source skew but does not eliminate dataset bias."
+  }
+}

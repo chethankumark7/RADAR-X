@@ -1,0 +1,36 @@
+{
+  "v1_baseline": {
+    "validation_macro_f1": 0.7496861010648007,
+    "internal_accuracy": 0.8032345013477089,
+    "internal_balanced_accuracy": 0.7957014990341976,
+    "internal_macro_f1": 0.7997715852359079,
+    "internal_macro_roc_auc": 0.9214096258067542,
+    "internal_ece_calibrated": 0.04156372280455022,
+    "external_3cls_accuracy": 0.43427230046948356,
+    "external_covid_3cls_recall": 0.2863849765258216,
+    "external_2cls_accuracy": 0.6514084507042254,
+    "external_2cls_roc_auc": 0.71223743084485
+  },
+  "final_candidate": {
+    "name": "Candidate_A_V1_Adaptation",
+    "validation_macro_f1": 0.6542845243131284,
+    "internal_accuracy": 0.7951482479784366,
+    "internal_balanced_accuracy": 0.7820327496198759,
+    "internal_macro_f1": 0.790352183713919,
+    "internal_macro_roc_auc": 0.9268741701902764,
+    "internal_ece_calibrated": 0.07279438696138942,
+    "polcovid_holdout_macro_f1": 0.5079691017058835,
+    "external_3cls_accuracy": 0.37089201877934275,
+    "external_covid_3cls_recall": 0.19014084507042253,
+    "external_2cls_accuracy": 0.6654929577464789,
+    "external_2cls_roc_auc": 0.7592904846921907
+  },
+  "deltas_vs_v1": {
+    "validation_macro_f1": -0.09540157675167227,
+    "internal_macro_f1": -0.009419401521988835,
+    "internal_accuracy": -0.008086253369272267,
+    "external_3cls_accuracy": -0.06338028169014082,
+    "external_covid_3cls_recall": -0.09624413145539909,
+    "external_2cls_accuracy": 0.014084507042253502
+  }
+}

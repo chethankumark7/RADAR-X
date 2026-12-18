@@ -1,0 +1,98 @@
+{
+  "has_polcovid": true,
+  "grouped_cv": {
+    "executed": true,
+    "reason": null,
+    "folds": [
+      {
+        "fold": 0,
+        "n_val": 1254,
+        "hospitals": [
+          "polcovid_Katedra I Oddzia\u0142 Kliniczny Chor\u00f3b Zaka\u017anych i Hepatologii",
+          "polcovid_Szpital Czerniakowski w Warszawie",
+          "polcovid_Zak\u0142ad Diagnostyki Obrazowej Szpital \u015al\u0105ski w Cieszynie"
+        ],
+        "macro_f1": 0.5869499554433397,
+        "balanced_accuracy": 0.6080204698625752,
+        "per_class_recall": {
+          "Normal": 0.7961711711711712,
+          "COVID-19": 0.38461538461538464,
+          "Other Pneumonia": 0.6432748538011696
+        },
+        "worst_hospital_macro_f1": 0.20817369093231164,
+        "duration_min": 4.394835929075877
+      },
+      {
+        "fold": 1,
+        "n_val": 1091,
+        "hospitals": [
+          "polcovid_Centralny Szpital Kliniczny MSWiA Warszawa",
+          "polcovid_Narodowy Instytut Onkologii",
+          "polcovid_Slaski Uniwersytet Medyczny w Katowicach",
+          "polcovid_Szpital Rejonowy w Raciborzu",
+          "polcovid_Uniwersytecki Szpital Kliniczny w Opolu"
+        ],
+        "macro_f1": 0.4404696832397455,
+        "balanced_accuracy": 0.5413797626073841,
+        "per_class_recall": {
+          "Normal": 0.4117647058823529,
+          "COVID-19": 0.45962732919254656,
+          "Other Pneumonia": 0.7527472527472527
+        },
+        "worst_hospital_macro_f1": 0.22751322751322753,
+        "duration_min": 4.387179895242055
+      },
+      {
+        "fold": 2,
+        "n_val": 1389,
+        "hospitals": [
+          "polcovid_Przychodnia Specjalistyczna Prognostic w Knurowie",
+          "polcovid_Wojewodzki Szpital Specjalistyczny im. J.Gromkowskiego we Wroclawiu"
+        ],
+        "macro_f1": 0.4267642683695616,
+        "balanced_accuracy": 0.45845760582753203,
+        "per_class_recall": {
+          "Normal": 0.863013698630137,
+          "COVID-19": 0.18032786885245902,
+          "Other Pneumonia": 0.33203125
+        },
+        "worst_hospital_macro_f1": 0.4303535904571594,
+        "duration_min": 3.428706343968709
+      }
+    ],
+    "macro_f1_mean": 0.48472796901754894,
+    "macro_f1_std": 0.07249809413962494,
+    "balanced_acc_mean": 0.5359526127658304,
+    "worst_fold_macro_f1": 0.4267642683695616
+  },
+  "shortcut_probes": [
+    {
+      "perturbation": "border_mask_16px",
+      "accuracy": 0.7520215633423181,
+      "flip_rate": 0.16711590296495957,
+      "mean_conf": 0.7603179812431335
+    },
+    {
+      "perturbation": "intensity_scale_0.85",
+      "accuracy": 0.8086253369272237,
+      "flip_rate": 0.0889487870619946,
+      "mean_conf": 0.8346000909805298
+    },
+    {
+      "perturbation": "intensity_scale_1.15",
+      "accuracy": 0.7924528301886793,
+      "flip_rate": 0.1105121293800539,
+      "mean_conf": 0.791659951210022
+    }
+  ],
+  "gradcam_sanity": {
+    "mean_cosine_sim_after_head_block4_randomization": 0.5414018481969833,
+    "per_sample": [
+      0.5815865993499756,
+      0.521572470664978,
+      0.7088484168052673,
+      0.3535999059677124
+    ]
+  },
+  "validation_improved_over_v1": false
+}

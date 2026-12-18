@@ -1,0 +1,16 @@
+{
+  "schema_version": "rx_class_mapping_v1",
+  "directive": "RX-DATA-002",
+  "canonical_classes": {
+    "0": "Normal",
+    "1": "COVID-19",
+    "2": "Other Pneumonia"
+  },
+  "name_to_index": {
+    "Normal": 0,
+    "COVID-19": 1,
+    "Other Pneumonia": 2
+  },
+  "internal_excluded_label": "Indeterminate/Excluded",
+  "rationale": "Resolved previous class-index mismatch across RADAR-X docs per RX-DATA-002 \u00a710.3 and ADR-010."
+}

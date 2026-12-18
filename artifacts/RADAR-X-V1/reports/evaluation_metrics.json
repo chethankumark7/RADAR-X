@@ -1,0 +1,110 @@
+{
+  "validation": {
+    "accuracy": 0.7601078167115903,
+    "macro_f1": 0.7496861010648007,
+    "temperature": 1.6397548913955688,
+    "ece_uncalibrated": 0.10738197732164531,
+    "ece_calibrated": 0.03746101011163141
+  },
+  "internal_test": {
+    "n_images": 371,
+    "accuracy": 0.8032345013477089,
+    "balanced_accuracy": 0.7957014990341976,
+    "macro_f1": 0.7997715852359079,
+    "weighted_f1": 0.8044815950645845,
+    "macro_roc_auc_ovr": 0.9214096258067542,
+    "ece_uncalibrated": 0.07314964582656593,
+    "ece_calibrated": 0.04156372280455022,
+    "brier_uncalibrated": 0.2981293797492981,
+    "brier_calibrated": 0.29124927520751953,
+    "confusion_matrix": [
+      [
+        150,
+        1,
+        26
+      ],
+      [
+        2,
+        76,
+        11
+      ],
+      [
+        27,
+        6,
+        72
+      ]
+    ],
+    "per_class": {
+      "Normal": {
+        "precision": 0.8379888268156425,
+        "recall_sensitivity": 0.847457627118644,
+        "specificity": 0.8505154639175257,
+        "f1": 0.8426966292134831,
+        "support": 177,
+        "roc_auc_ovr": 0.919797309103617,
+        "pr_auc_ovr": 0.9055377043750464
+      },
+      "COVID-19": {
+        "precision": 0.9156626506024096,
+        "recall_sensitivity": 0.8539325842696629,
+        "specificity": 0.975177304964539,
+        "f1": 0.8837209302325582,
+        "support": 89,
+        "roc_auc_ovr": 0.9865726352697426,
+        "pr_auc_ovr": 0.9516641474971838
+      },
+      "Other Pneumonia": {
+        "precision": 0.6605504587155964,
+        "recall_sensitivity": 0.6857142857142857,
+        "specificity": 0.8609022556390977,
+        "f1": 0.6728971962616822,
+        "support": 105,
+        "roc_auc_ovr": 0.857858933046903,
+        "pr_auc_ovr": 0.6920258839708374
+      }
+    }
+  },
+  "internal_test_patient_bootstrap_95ci": {
+    "n_groups": 267,
+    "n_resamples": 1000,
+    "accuracy_95ci": [
+      0.7630818339450988,
+      0.8457633857858794
+    ],
+    "balanced_accuracy_95ci": [
+      0.7489570340708325,
+      0.8401044842044822
+    ],
+    "macro_f1_95ci": [
+      0.7531153112408883,
+      0.8423149523143484
+    ]
+  },
+  "external_test_covidgr": {
+    "cohort": "COVIDGR-1.0 (Granada, Spain; U-Net lung-cropped PA; missing patient IDs)",
+    "n_images": 852,
+    "contains_other_pneumonia": false,
+    "three_class_exact_accuracy": 0.43427230046948356,
+    "other_pneumonia_drift_count": 332,
+    "other_pneumonia_drift_rate": 0.38967136150234744,
+    "two_class_covid_vs_normal_accuracy": 0.6514084507042254,
+    "two_class_balanced_accuracy": 0.6514084507042253,
+    "two_class_roc_auc": 0.71223743084485,
+    "covid_sensitivity_2cls": 0.5046948356807511,
+    "normal_specificity_2cls": 0.7981220657276995,
+    "confusion_matrix_2x3": [
+      [
+        248,
+        59,
+        119
+      ],
+      [
+        91,
+        122,
+        213
+      ]
+    ],
+    "ece_calibrated_3cls": 0.19134960634887496,
+    "ece_uncalibrated_3cls": 0.29295400844913133
+  }
+}
